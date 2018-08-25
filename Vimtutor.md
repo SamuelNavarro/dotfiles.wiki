@@ -39,3 +39,7 @@
   - 'is': 'incsearch' - Muestra resultados parciales. 
   - 'hls' 'hlsearch' - Highlight.
 - ```Ctrl + w``` para navegar entre una y otra ventana?? (REVISAR).
+
+
+## Tags.
+```:tag <name>```: te manda a la definición. Dentro del código si utilizo ```Ctrl + ]``` te lleva a lo que está debajo de tu cursor. ```Ctrl + t``` regresas en donde estabas.  
