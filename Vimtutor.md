@@ -14,6 +14,10 @@
 - ```p```: Pone texto borrado después del cursor. 
 - ```cw```: Para cambiar una parte de la palabra. Empieza a cambiar desde donde tienes el cursor hasta el final de la palabra. 
  - Mandato change funciona igual que delete: [número] - mandato - objeto. ```cw``` palabra ```c$``` fin de la línea. 
+ - `@:`: Nos sirve para repetir el último comando que se invocó. Muy útil para enviar código a jupyter qtconsole.  
+
+
+
 #### Navegación
 - ```Ctrl + g```: mostrar situación en el fichero y estado.
 - ```G```: ir al final. [número de línea] + ```G``` regresar a esa línea. 
