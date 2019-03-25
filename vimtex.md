@@ -30,8 +30,8 @@ Asimismo, la línea
 
 ## VimTex CheatSheet
 
-1. Compiling the document <localleader>ll.
-2. Open pdf viewer and/or do forward seraching with <localleader>lv.
-3. Stop the running compilation with <localleader>ll (or <localleader>lk).
-4. To parse the log file for errors and warnings, <localleader>le.
-5. To clean aux files, press <localleader>lc (or <localleader>lC to remove pdf's.
+1. Compiling the document `<localleader>ll`
+2. Open pdf viewer and/or do forward seraching with `<localleader>lv`
+3. Stop the running compilation with `<localleader>ll` (or `<localleader>lk`).
+4. To parse the log file for errors and warnings, `<localleader>le`
+5. To clean aux files, press `<localleader>lc` (or `<localleader>lC` to remove pdf's.
