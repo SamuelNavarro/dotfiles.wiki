@@ -10,6 +10,9 @@ Se motivó por este ejemplo: https://castel.dev/post/lecture-notes-1/
 4. [UltiSnips](https://github.com/SirVer/ultisnips)
 
 
+
+## UltiSnips
+
 En cuanto a UltiSnips se tiene que utilizar también `Plugin 'honza/vim-snippets'` y luego en el .vimrc:
 
 ```
@@ -24,8 +27,7 @@ let g:UltiSnipsListSnippets="<c-l>"
 Se hizo un remap para no tener problemas con ycm.
 
 Asimismo, la línea 
-`let g:UltiSnipsSnippetDirectories=["CustomSnips", "UltiSnips"]` nos ayuda a especificar nuestros propios Snippets para diferentes proyectos. En este caso, puse algunos ejemplos en **CustomSnips**.
-
+`let g:UltiSnipsSnippetDirectories=["CustomSnips", "UltiSnips"]` nos ayuda a especificar nuestros propios Snippets para diferentes proyectos. En este caso, puse algunos ejemplos en **CustomSnips**. Para archivos .tex
 
 
 ## VimTex CheatSheet
