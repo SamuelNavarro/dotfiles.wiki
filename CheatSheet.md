@@ -23,6 +23,8 @@
 7. `<leader>cA`: **Adds comment delimiters to the end of line and goes into insert mode between them.**
 8. `<leader>cu`: Uncomments the selected line(s).
 
+### Vim-Fugitive
+1. `:Gstatus`
 
 
 ## Consideraciones
