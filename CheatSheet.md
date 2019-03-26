@@ -25,15 +25,8 @@
 
 ### Vim-Fugitive
 1. `:Gstatus`
-2. `:Gpush`
-3. 
-4.
-
-prueba
-prueba2
-prueba3
-prueba4
-prueba5
+2. `:Gcommit -m "message"`
+3. `:Git [args]` Run an arbitrary git command.
 
 
 ## Consideraciones
