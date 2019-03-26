@@ -26,6 +26,7 @@
 ### Vim-Fugitive
 1. `:Gstatus`
 2. `:Gpush`
+3. 
 
 
 ## Consideraciones
