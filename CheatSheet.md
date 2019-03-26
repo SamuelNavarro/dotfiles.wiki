@@ -27,6 +27,7 @@
 1. `:Gstatus`
 2. `:Gpush`
 3. 
+4.
 
 
 ## Consideraciones
